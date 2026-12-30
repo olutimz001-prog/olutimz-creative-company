@@ -12,7 +12,7 @@ const ABOUT = "Deliver photos and videos to your clients in a private online gal
 export const metadata: Metadata = {
   title: { default: APP_NAME, template: `%s · ${APP_NAME}` },
   description: ABOUT,
-  metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000")),
   openGraph: { title: APP_NAME, description: ABOUT, images: [SHARE_IMAGE] },
 };
 
