@@ -1,0 +1,11 @@
+node_modules/
+.next/
+data/
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+# Stock videos: kept out of the public repository, see README
+public/hero.mp4
+public/hero-phone.mp4
+public/samples/garden.mp4
